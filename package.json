@@ -1,0 +1,14 @@
+{
+  "name": "holy-marker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "test": "node --test",
+    "lint": "node --check server.mjs && node --check public/app.js && node --check public/books.js",
+    "build": "node scripts/build.mjs"
+  },
+  "engines": { "node": ">=20" }
+}
